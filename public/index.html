@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>La Cloclothèque</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>La Cloclothèque</h1>
+      <p>La petite bibliothèque de films de la famille 🎬</p>
+    </header>
+
+    <section class="card">
+      <h2 id="form-title">Ajouter un film</h2>
+      <form id="movie-form">
+        <input type="hidden" id="movie-id" />
+
+        <div class="form-row">
+          <label for="title">Titre *</label>
+          <div class="inline-row">
+            <input type="text" id="title" required placeholder="Ex: Le Seigneur des Anneaux" />
+            <button type="button" id="btn-fetch-info" class="secondary">
+              Rechercher les infos
+            </button>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="director">Réalisateur</label>
+          <input type="text" id="director" placeholder="Ex: Peter Jackson" />
+        </div>
+
+        <div class="form-row">
+          <label for="year">Année</label>
+          <input type="number" id="year" min="1900" max="2100" placeholder="2001" />
+        </div>
+
+        <div class="form-row">
+          <label>Genres</label>
+          <div class="genres-grid" id="genres-container">
+            <!-- Les genres sont générés par JS -->
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="synopsis">Synopsis</label>
+          <textarea id="synopsis" rows="3" placeholder="Résumé du film..."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="primary" id="btn-save">Enregistrer</button>
+          <button type="button" class="secondary" id="btn-cancel-edit" style="display:none;">
+            Annuler la modification
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Mes films</h2>
+
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <label for="search">Recherche :</label>
+          <input
+            type="text"
+            id="search"
+            placeholder="Titre, réalisateur, synopsis..."
+          />
+        </div>
+
+        <div class="toolbar-group">
+          <label for="sort-field">Trier par :</label>
+          <select id="sort-field">
+            <option value="title">Titre (A-Z)</option>
+            <option value="year">Année</option>
+            <option value="director">Réalisateur</option>
+          </select>
+          <button type="button" id="sort-order-toggle" class="icon-button" title="Changer l'ordre">
+            ↑
+          </button>
+        </div>
+
+        <div class="toolbar-group">
+          <label for="filter-genre">Filtrer par genre :</label>
+          <select id="filter-genre">
+            <option value="">Tous</option>
+            <!-- options genres ajoutées par JS -->
+          </select>
+        </div>
+      </div>
+
+      <div id="movies-list" class="movies-list">
+        <!-- Liste des films générée par JS -->
+      </div>
+
+      <p id="empty-message" class="empty-message" style="display:none;">
+        Aucun film pour le moment. Ajoute ton premier film ci-dessus 😊
+      </p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

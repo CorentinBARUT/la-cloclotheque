@@ -1,0 +1,26 @@
+{
+  "name": "la-cloclotheque",
+  "version": "1.0.0",
+  "description": "Petite webapp familiale pour gérer la bibliothèque de films.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "films",
+    "bibliotheque",
+    "famille",
+    "webapp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "express": "^4.19.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

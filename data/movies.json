@@ -1,0 +1,34 @@
+{
+  "movies": [
+    {
+      "id": "98e7165f-63b3-4cd3-8a90-e56457a051e5",
+      "title": "inception",
+      "director": "Christopher Nolan",
+      "year": "2010",
+      "genres": [
+        "Action"
+      ],
+      "synopsis": "Dom Cobb is a skilled thief, the absolute best in the dangerous art of extraction, stealing valuable secrets from deep within the subconscious during the dream state, when the mind is at its most vulnerable. Cobb's rare ability has made him a coveted player in this treacherous new world of corporate espionage, but it has also made him an international fugitive and cost him everything he has ever loved. Now Cobb is being offered a chance at redemption. One last job could give him his life back but only if he can accomplish the impossible, inception. Instead of the perfect heist, Cobb and his team of specialists have to pull off the reverse: their task is not to steal an idea, but to plant one. If they succeed, it could be the perfect crime. But no amount of careful planning or expertise can prepare the team for the dangerous enemy that seems to predict their every move. An enemy that only Cobb could have seen coming."
+    },
+    {
+      "id": "63023928-2900-4153-aa30-c641deb0d217",
+      "title": "interstellar",
+      "director": "Christopher Nolan",
+      "year": "2014",
+      "genres": [
+        "Science-fiction"
+      ],
+      "synopsis": "Earth's future has been riddled by disasters, famines, and droughts. There is only one way to ensure mankind's survival: Interstellar travel. A newly discovered wormhole in the far reaches of our solar system allows a team of astronauts to go where no man has gone before, a planet that may have the right environment to sustain human life."
+    },
+    {
+      "id": "e333473d-92b5-4bcc-97ec-b92fbebf5f23",
+      "title": "django",
+      "director": "Sergio Corbucci",
+      "year": "1966",
+      "genres": [
+        "Action"
+      ],
+      "synopsis": "Squelching across a God-forsaken ghost town near the US/Mexican border, always dragging a heavy coffin, blue-eyed Django, a drifting, mud-spattered, former Union soldier, saves runaway María from certain death. But, the wooden container with the mysterious content has already caught the attention of the racist ex-Confederate officer, Major Jackson, and his gang of white supremacists, and before long, things get nasty. Now, the guns have the final say, and as if that weren't enough, Jackson's sworn enemy, General Hugo Rodríguez, and his feared revolutionaries, enter the picture, wanting to have a piece of the action. Can Django, the taciturn stranger with the lighting-fast right hand, take on two armies of murderous henchmen, and live to tell the tale?"
+    }
+  ]
+}
